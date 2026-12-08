@@ -48,7 +48,6 @@ int main()
         return -1;
     }
     
-    
     printf("Enter the elements\n");
     for(iCnt = 0;iCnt< iSize; iCnt++)
     {
@@ -61,5 +60,5 @@ int main()
 
     free(p);
 
-    return EXIT_SUCCESS;;
+    return EXIT_SUCCESS;
 }

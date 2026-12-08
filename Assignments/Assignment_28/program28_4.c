@@ -53,5 +53,5 @@ int main()
 
     free(p);
 
-    return EXIT_SUCCESS;;
+    return EXIT_SUCCESS;
 }

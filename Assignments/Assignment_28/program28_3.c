@@ -21,8 +21,7 @@ void Display(int Arr[], int iLength)
         if((Arr[iCnt] % 5 == 0) && (Arr[iCnt] % 2 == 0))
         {
             printf("%d\t",Arr[iCnt]);
-        }
-        
+        }   
     }
 }
 
@@ -53,5 +52,5 @@ int main()
 
     free(p);
 
-    return EXIT_SUCCESS;;
+    return EXIT_SUCCESS;
 }

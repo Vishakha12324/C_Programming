@@ -1,7 +1,7 @@
 /////////////////////////////////////////////////////////////////////////////
 //
 //  Function Name : Frequency()
-//  Input         : int, int
+//  Input         : int, int, int
 //  Output        : int
 //  Description   : Accept N number from user & accept another number as NO, returns frequency of NO from it
 //  Date          : 9/12/2026

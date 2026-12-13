@@ -55,7 +55,7 @@ int main()
         scanf("%d",&p[iCnt]);
     }
 
-    iRet = Minimum(p, iSize);
+    iRet = Difference(p, iSize);
     printf("Difference is %d", iRet);
 
     free(p);
